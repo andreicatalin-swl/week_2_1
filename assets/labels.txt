@@ -1,66 +1,69 @@
 # Email labels for assets/inbox.json
 #
-# Rule: one label per email = the topic of what the school needs to do.
-#   1. Label the request, not its cause or tone.
-#   2. Two separate requests: the one with the earliest deadline wins.
-#   3. Still tied: use the request mentioned first.
+# Motivation for choosing these labels: they come from reading the inbox and
+# together cover most of the emails. Each one stands for a kind of work the
+# school has to do, so the label shows what to do next, not just what the email
+# mentions.
+#
+# Rule: if an email clearly fits one of the labels below, give it that label.
+# If not, use other, with one word for what it is about: other (sales).
 #
 # Labels:
 #   schedule    cancel, move or confirm a lesson
 #   enrolment   questions from possible new students
 #   invoice     bills, payments and corrections
 #   exam        exam bookings, questions and requirements
-#   junk        can be ignored: scams, sales pitches, mail meant for someone else
 #   vehicle     the lesson cars
 #   complaint   dissatisfaction with a lesson or instructor
 #   progress    how a student is doing
 #   privacy     personal data requests
 #   job         job applications
-#   none        worth reading, but the school does not need to do anything
+#   none        the school does not need to do anything
+#   other (...) does not clearly fit any label above
 #
 
 nr | sender                    | subject                                                                 | label
-01 | Sanne Vreugdenhil         | Starting driving lessons                                                | 
-02 | Tim Okkerse               | Not tomorrow                                                            | 
-03 | Noor Bleijenberg          | cancel lesson 22 October                                                | 
-04 | Jelle Aarnoutse           | reschedule lesson to Wednesday afternoon?                               | 
-05 | Dennis van Loenhout       | More students from Hoevenberg via Google                                | 
-06 | Administratie Noordkamp   | Changed account number, please update your records                      | 
-07 | Fenna Does                | lesson today                                                            | 
-08 | Rinus Haverkort           | RE: invoice 2026-0914 (third time I am mailing about this)              | 
-09 | Emma Tjoelker             | reminder even though I paid                                             | 
-10 | Autobedrijf Noordkamp     | Invoice N2610-0442 maintenance lesson car                               | 
-11 | CBR                       | Confirmation of reservation practical exam B                            | 
-12 | Lotte Veenhuizen          | questions about the exam                                                | 
-13 | Vakblad Rijschoolpraktijk | Newsletter October: lesson prices, pass rates and the best apps         | 
-14 | Petra Schouwenaar         | progress of my son Bas                                                  | 
-15 | Kasper Munnik             | signing up, but a question first                                        | 
-16 | Priya Raghunath           | Driving lessons in English?                                             | 
-17 | Sven Dalhuisen            | invoice in the name of my employer                                      | 
-18 | Sven Dalhuisen            | RE: invoice in the name of my employer                                  | 
-19 | Marit Spoelstra           | RE: new time                                                            | 
-20 | Joep Reindersma           | Wednesday and something else                                            | 
-21 | kevinnn                   | DRIVING LESSON!!! ASAP PLEASE!!!                                        | 
-22 | Mevrouw A. Terbeek        | Your visibility in the region                                           | 
-23 | (no name)                 | lesson car                                                              | 
-24 | Wessel Kootstra           | health declaration, see attachment                                      | 
-25 | Bram Oudshoorn            | lesson of 13 October not my fault                                       | 
-26 | Imke Vollebregt           | PASSED!!                                                                | 
-27 | Daan Kuiperij             | request to delete data                                                  | 
-28 | Melanie Doorenbosch       | lesson Friday                                                           | 
-29 | Teun Blijdorp             | when can I start                                                        | 
-30 | Fatima El Harchi          | automatic                                                               | 
-31 | Youri Krabbendam          | package prices                                                          | 
-32 | Hilde Stroomer            | ill, lessons Monday                                                     | 
-33 | Boekhoudpakket            | 3 invoices are overdue                                                  | 
-34 | Noud Wagenvoort           | theory with you?                                                        | 
-35 | Jordy Nieuwenhuis         | can't today                                                             | 
-36 | Gerda Pluimers            | my order has not been delivered                                         | 
-37 | Marco Zeelenberg          | application driving instructor                                          | 
-38 | Senna Broekhuijsen        | scratch on the car                                                      | 
-39 | Robin Takkenberg          | invoice is not right I think                                            | 
-40 | G. Derksen                | Hanneke's lessons                                                       | 
-41 | Factuurservice            | Your invoice 2026-10-884 is ready                                       | 
-42 | Lieke Wammes              | tomorrow                                                                | 
-43 | Ziggy Verbrugge           | (no subject)                                                            | 
-44 | Branchevereniging         | Members' bulletin: new requirements for lesson vehicles as of 1 January | 
+01 | Sanne Vreugdenhil         | Starting driving lessons                                                | enrolment
+02 | Tim Okkerse               | Not tomorrow                                                            | schedule
+03 | Noor Bleijenberg          | cancel lesson 22 October                                                | schedule
+04 | Jelle Aarnoutse           | reschedule lesson to Wednesday afternoon?                               | schedule
+05 | Dennis van Loenhout       | More students from Hoevenberg via Google                                | other (sales)
+06 | Administratie Noordkamp   | Changed account number, please update your records                      | invoice
+07 | Fenna Does                | lesson today                                                            | complaint
+08 | Rinus Haverkort           | RE: invoice 2026-0914 (third time I am mailing about this)              | invoice
+09 | Emma Tjoelker             | reminder even though I paid                                             | invoice
+10 | Autobedrijf Noordkamp     | Invoice N2610-0442 maintenance lesson car                               | invoice
+11 | CBR                       | Confirmation of reservation practical exam B                            | exam
+12 | Lotte Veenhuizen          | questions about the exam                                                | exam
+13 | Vakblad Rijschoolpraktijk | Newsletter October: lesson prices, pass rates and the best apps         | other (newsletter)
+14 | Petra Schouwenaar         | progress of my son Bas                                                  | progress
+15 | Kasper Munnik             | signing up, but a question first                                        | enrolment
+16 | Priya Raghunath           | Driving lessons in English?                                             | enrolment
+17 | Sven Dalhuisen            | invoice in the name of my employer                                      | invoice
+18 | Sven Dalhuisen            | RE: invoice in the name of my employer                                  | invoice
+19 | Marit Spoelstra           | RE: new time                                                            | schedule
+20 | Joep Reindersma           | Wednesday and something else                                            | schedule
+21 | kevinnn                   | DRIVING LESSON!!! ASAP PLEASE!!!                                        | enrolment
+22 | Mevrouw A. Terbeek        | Your visibility in the region                                           | other (sales)
+23 | (no name)                 | lesson car                                                              | other (empty)
+24 | Wessel Kootstra           | health declaration, see attachment                                      | exam
+25 | Bram Oudshoorn            | lesson of 13 October not my fault                                       | invoice
+26 | Imke Vollebregt           | PASSED!!                                                                | none
+27 | Daan Kuiperij             | request to delete data                                                  | privacy
+28 | Melanie Doorenbosch       | lesson Friday                                                           | schedule
+29 | Teun Blijdorp             | when can I start                                                        | enrolment
+30 | Fatima El Harchi          | automatic                                                               | enrolment
+31 | Youri Krabbendam          | package prices                                                          | other (prices)
+32 | Hilde Stroomer            | ill, lessons Monday                                                     | schedule
+33 | Boekhoudpakket            | 3 invoices are overdue                                                  | invoice
+34 | Noud Wagenvoort           | theory with you?                                                        | other (theory)
+35 | Jordy Nieuwenhuis         | can't today                                                             | schedule
+36 | Gerda Pluimers            | my order has not been delivered                                         | other (order)
+37 | Marco Zeelenberg          | application driving instructor                                          | job
+38 | Senna Broekhuijsen        | scratch on the car                                                      | vehicle
+39 | Robin Takkenberg          | invoice is not right I think                                            | invoice
+40 | G. Derksen                | Hanneke's lessons                                                       | schedule
+41 | Factuurservice            | Your invoice 2026-10-884 is ready                                       | invoice
+42 | Lieke Wammes              | tomorrow                                                                | schedule
+43 | Ziggy Verbrugge           | (no subject)                                                            | schedule
+44 | Branchevereniging         | Members' bulletin: new requirements for lesson vehicles as of 1 January | vehicle
