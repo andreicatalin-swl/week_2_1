@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./assets/**)",
+      "Edit(./assets/**)",
+      "Bash(*assets*)",
+      "PowerShell(*assets*)"
+    ]
+  }
+}
