@@ -1,0 +1,84 @@
+# How to run everything
+
+All commands are for PowerShell. Docker Desktop has to be open.
+
+You need two windows: one for the gateway to Claude, which has to stay open, and one for the rest.
+
+## Window 1: the gateway
+
+**1. Go to the root folder of this project.**
+
+**2. Create the Python environment.** Only needed the first time.
+
+```powershell
+python -m venv .venv
+```
+
+**3. Activate it**
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+**4. Install the Claude package.** Only needed the first time; it can take a few minutes.
+
+```powershell
+pip install claude-agent-sdk
+```
+
+**5. Start the gateway.** It uses the Claude login that is already on this computer, so there is no API key. Keep this window open.
+
+```powershell
+python gateway.py
+```
+
+## Window 2: n8n and the workflow
+
+**1. Go to the root folder of this project.**
+
+**2. Choose the inbox.** Skip this step to use the made-up emails in `test_inbox.json`. For the real inbox (change the path if the file is somewhere else):
+
+```powershell
+$env:INBOX_FILE = "./assets/inbox.json"
+```
+
+**3. Start n8n and wait until it is ready.** This can take up to a minute the first time. Don't skip the second line: loading the workflow too early can crash n8n.
+
+```powershell
+docker compose up -d
+while (-not (docker compose logs n8n | Select-String "Editor is now accessible")) { Start-Sleep 2 }
+```
+
+**4. Load the workflow into n8n.** Only needed the first time, and after `workflow.json` has changed. It replaces the copy in n8n, including changes you made in the editor.
+
+```powershell
+docker compose exec -T n8n n8n import:workflow --input=/data/workflow.json | Select-Object -Last 1
+```
+
+It should say `Successfully imported 1 workflow.`
+
+**5. Run the workflow**
+
+```powershell
+docker compose exec -T -e N8N_RUNNERS_BROKER_PORT=5680 n8n n8n execute --id=BrandeveenTriage | Select-Object -Last 3
+```
+
+This takes roughly 5 to 10 seconds per email and shows nothing until it is done. Then you see `"status": "success"`, or the error that stopped it. (The port setting is there because n8n itself already uses the normal one.)
+
+You can also run it in the browser: open http://localhost:5678, open "Brandeveen email triage" and click **Execute workflow**.
+
+**6. Look at the result:** `output/output.json`, with one entry per email.
+
+## Stop
+
+Press Ctrl+C in window 1. In window 2:
+
+```powershell
+docker compose stop
+```
+
+## Good to know
+
+- **Error `the gateway gave no answer`:** the gateway in window 1 is not running.
+- **Back to the made-up emails:** run `Remove-Item Env:INBOX_FILE`, then continue from step 3.
+- **Another inbox overwrites the result.** Copy `output/output.json` first if you want to keep it.
