@@ -16,7 +16,7 @@ from claude_agent_sdk import ClaudeAgentOptions, ResultMessage, query
 
 HOST = "127.0.0.1"  # only reachable from this computer
 PORT = 8765
-MODEL = "claude-haiku-5-5"
+MODEL = "claude-sonnet-5-6"
 TIMEOUT_SECONDS = 90
 
 
