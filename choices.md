@@ -207,6 +207,7 @@ We ran all 44 emails again without the model. Our flow has no API key to remove,
 
 - **The schedule:** whether a lesson exists or a time is free. A draft says "we have received your cancellation", never "your lesson has been cancelled".
 - **Payment status:** whether an invoice has been paid.
+- **Suspicious invoices without an account number:** the flow only warns about a payment request if there is an account number in the email. Other invoices never get a draft, but Ruben has to spot a fake one himself.
 - **The list of students:** whether someone is really a student.
 - **Emails from before 9 October:** what was agreed earlier.
 
