@@ -23,6 +23,7 @@ Times, prices and rules are copied from the case. A draft may only use facts fro
 
 - Cancelling and rescheduling is free up to 48 hours before the lesson. Within 48 hours the lesson is charged in full, also in case of illness. Exceptions exist, but Ruben decides those case by case.
 - Only Ruben confirms a new time. The schedule is in a separate program that is not connected to the mail. From this inbox nobody can see whether a time is free.
+- A new student who hears nothing for 3 days often goes to another driving school.
 - Lessons from 16.5 years. Practical exam from 17 years, and then you drive under supervision until you are 18.
 - The driving school does not do theory itself. For that they refer to their regular theory partner. What that costs, the driving school does not know.
 - Invoices go every four weeks and have to be paid within 14 days. After that a reminder follows, and after 28 days a second one.
@@ -39,3 +40,4 @@ Times, prices and rules are copied from the case. A draft may only use facts fro
 - Someone can sign up before they are old enough for lessons.
 - Questions about theory lessons: Ruben gives the details of the theory partner himself.
 - Moving an exam: Ruben decides each time.
+- A lesson is only cancelled once Ruben has taken it out of the schedule himself. Until then we have only received the request.

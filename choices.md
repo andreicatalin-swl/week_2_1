@@ -39,6 +39,7 @@ The flow sorts every email and writes a draft for the easy ones. It cannot send 
 | `reason` | why there is no draft, or `null` |
 | `sources` | where each fact in the draft comes from |
 | `open_points` | facts that are still missing in the draft |
+| `notes` | what Ruben should notice: another subject, or an attachment that is missing |
 | `decided_by` | rules or cloud model |
 
 ## The workflow
@@ -134,7 +135,9 @@ If an email has two subjects, a complaint wins, otherwise the most urgent one. T
 
 ## 2. Urgency
 
-Code always calculates the urgency, never the model. "Now" is Monday 19 October 2026, 08:00 (`nu` in `inbox.json`, and in the knowledge base for the model). The question is: does Ruben still have 48 hours if he waits?
+Code always calculates the urgency, never the model. "Now" is Monday 19 October 2026, 08:00 (`nu` in `inbox.json`, and the same in the knowledge base). The question is: does Ruben still have 48 hours if he waits?
+
+The code reads the 48 hours, the lesson times and the three days for sign-ups from `knowledge_base.md`. If one of them is missing, or the two current moments differ, the flow stops.
 
 | Date of the lesson, exam or payment | Urgency |
 |---|---|
@@ -163,7 +166,8 @@ Some emails have their own rule:
 | Cancellations that are late, over or without a clear date | It may cost the student money, and only Ruben makes exceptions |
 | Questions the knowledge base cannot answer | We would have to make something up |
 | Good news, such as a passed exam | Ruben wants to congratulate students himself |
-| Spam and automatic emails | No reply needed. This is the only kind Ruben can skip |
+| Automatic messages about an exam | A reply does not arrive, but Ruben does have to know |
+| Spam and other automatic emails | No reply needed. This is the only kind Ruben can skip |
 
 All other emails get a draft. Every fact in it names its source: the knowledge base, the email, an answer from Ruben or our own 48-hour calculation. A missing fact stays visible, for example `[OPEN: new time, Ruben confirms]`.
 
@@ -182,7 +186,7 @@ We choose per kind, not per email. To judge an email separately, the model would
 | The model does not answer | Try three times, then keep the rules' result, without a draft |
 | The model gives an unknown label or is in doubt | Keep the rules' result |
 | A draft contains a fact without a source | Throw it away, Ruben writes the reply |
-| The flow stops halfway | Every line is saved at once, so a restart continues where it stopped |
+| The flow stops halfway | Every line is saved at once, so a restart continues where it stopped. If the knowledge base or the inbox has changed, it starts again |
 | The flow runs twice | Lines are replaced, not added: 44, never 88 |
 
 ## 6. What the flow cannot see
@@ -218,3 +222,4 @@ These answers improve the drafts, but only on these subjects. The knowledge base
 | 9. Can someone sign up before they are old enough for lessons? | Yes |
 | 10. What should we tell students who ask about theory lessons? | I'll give them the details myself |
 | 11. Can a student move an exam? | I decide each time |
+| 12. When is a lesson really cancelled? | Once I have taken it out of the schedule |
