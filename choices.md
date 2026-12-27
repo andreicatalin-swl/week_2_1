@@ -188,6 +188,21 @@ We choose per kind, not per email. To judge an email separately, the model would
 | The flow stops halfway | Every line is saved at once, so a restart continues where it stopped. If the knowledge base or the inbox has changed, it starts again |
 | The flow runs twice | Lines are replaced, not added: 44, never 88 |
 
+### The failure test
+
+We ran all 44 emails again without the model. Our flow has no API key to remove, so we cut the connection to the model instead. The run did not stop, and **all 44 lines came out**, made by the rules alone.
+
+| | Without the model | With the model |
+|---|---|---|
+| Lines | 44 | 44 |
+| Label as we expected | 31 | 40 |
+| Urgency as we expected | 38 | 42 |
+| Drafts | 0 | 10 |
+| Private emails that stayed local | 9 of 9 | 9 of 9 |
+
+- **Most mistakes are safe.** Of the 13 wrong labels, 9 were `unclear`, and Ruben reads those himself.
+- **The worst mistake:** three emails for `today` ended up under `this-week`: a complaint (7) and two new sign-ups (16 and 30). So without the model, Ruben should also look at the emails for this week.
+
 ## 6. What the flow cannot see
 
 - **The schedule:** whether a lesson exists or a time is free. A draft says "we have received your cancellation", never "your lesson has been cancelled".
