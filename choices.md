@@ -2,6 +2,45 @@
 
 The flow sorts every email and writes a draft for the easy ones. It cannot send anything: Ruben reads every draft and sends it himself.
 
+## Input and output
+
+**Input: one email from `inbox.json`**
+
+| Field | Comment |
+|---|---|
+| `nr` | number of the email |
+| `bestand` | file name, not used |
+| `message_id` | unique ID of the email |
+| `in_reply_to` | ID of the email it replies to, or `null` |
+| `datum` | date and time of the email |
+| `van_naam` | sender's name |
+| `van` | sender's email address |
+| `aan` | recipient's email address |
+| `onderwerp` | subject |
+| `bijlagen` | list of attachments, can be empty |
+| `tekst` | the message itself |
+| `nu` | the current moment, given once for the whole inbox |
+
+**Output: one record per email**
+
+| Field | Comment |
+|---|---|
+| `nr` | copied from the input |
+| `van_naam` | copied from the input |
+| `onderwerp` | copied from the input |
+| `label` | one of the eight labels |
+| `urgency` | `vandaag`, `deze-week` or `kan-wachten` |
+| `flags` | zero or more of `privacy`, `geld` and `termijn` |
+| `blijft_lokaal` | true if the email may not go to the cloud model |
+| `cancelled_in_time` | yes, no, unknown or not applicable |
+| `answerable` | yes, partly or no |
+| `mens_nodig` | true if Ruben has to write the reply himself |
+| `draft` | the prepared reply, or `null` |
+| `reason` | why there is no draft, or `null` |
+| `sources` | where each fact in the draft comes from |
+| `open_points` | facts that are still missing in the draft |
+| `decided_by` | rules or cloud model |
+
 ## The workflow
 
 ### Step 1: Sort
@@ -86,7 +125,7 @@ This step decides using only the attributes from step 1. It adds one itself: `me
 | `examen` (exam) | sender `cbr.nl`, "praktijkexamen" | "examen", "geslaagd" |
 | `factuur` (invoice) | "factuurnummer", "aanmaning" | "betalen", "kosten" |
 | `klacht` (complaint) | "klacht", "ik ben ontevreden" | "jammer", "alweer" |
-| `geen-antwoord` (no reply) | header `Auto-Submitted: auto-replied` | header `List-Unsubscribe`, `noreply@` sender |
+| `geen-antwoord` (no reply) | "automatisch antwoord" in the subject | "uitschrijven", `noreply@` sender |
 | `onduidelijk` (unclear) | "sollicitatie", empty email | everything we cannot place |
 
 A signal from the last column never decides alone. The rules then answer `onduidelijk`, and the cloud model may choose a better label.
