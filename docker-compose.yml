@@ -15,7 +15,6 @@ services:
       - n8n_data:/home/node/.n8n
       - { type: bind, source: "${INBOX_FILE:-./test_inbox.json}", target: /data/inbox.json, read_only: true }
       - { type: bind, source: ./knowledge_base.md, target: /data/knowledge_base.md, read_only: true }
-      - { type: bind, source: ./ruben_answers.md, target: /data/ruben_answers.md, read_only: true }
       - { type: bind, source: ./workflow.json, target: /data/workflow.json, read_only: true }
       - ./output:/data/output
 

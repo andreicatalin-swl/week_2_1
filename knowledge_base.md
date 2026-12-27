@@ -1,6 +1,6 @@
 # Knowledge base: Rijschool Brandeveen
 
-Copied from the case. A draft may only use facts from this file, from the email itself, or from an answer by Ruben.
+Times, prices and rules are copied from the case. A draft may only use facts from this file or from the email itself.
 
 ## Times
 
@@ -27,3 +27,14 @@ Copied from the case. A draft may only use facts from this file, from the email 
 - Invoices go every four weeks and have to be paid within 14 days. After that a reminder follows, and after 28 days a second one.
 - Exams are applied for by the driving school at the CBR (the Dutch driving test authority), after the student has arranged their health declaration.
 - Whoever takes an exam has to be there 15 minutes before the start with a valid ID.
+
+## Answers from Ruben (MADE UP)
+
+> These answers do not come from Ruben. Replace them with his real answers before the final run, and then remove "(MADE UP)" from the heading.
+
+- The next step for a new student is to book a trial lesson.
+- The driving school does not offer an automatic car.
+- Students take the exam in the car they have lessons in.
+- Someone can sign up before they are old enough for lessons.
+- Questions about theory lessons: Ruben gives the details of the theory partner himself.
+- Moving an exam: Ruben decides each time.
