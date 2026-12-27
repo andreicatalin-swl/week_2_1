@@ -67,13 +67,7 @@ This takes roughly 5 to 10 seconds per email and shows nothing until it is done.
 
 You can also run it in the browser: open [the workflow](http://localhost:5678/workflow/BrandeveenTriage) and click **Execute** at the bottom. The first time, n8n asks you to create an owner account. It only exists on this computer, so the email can be made up.
 
-**6. Look at the result.** `output/board.html` is the triage board. Open it in your browser:
-
-```powershell
-Start-Process output/board.html
-```
-
-The data behind it is in `output/output.json`, with one entry per email.
+When it is done, see [Where the results are](#where-the-results-are).
 
 ## Stop
 
@@ -86,5 +80,24 @@ docker compose stop
 ## Good to know
 
 - **Error `the gateway gave no answer`:** the gateway in window 1 is not running.
+- **Error about `knowledge_base.md`:** a fact the flow calculates with is missing there, or the date after "Now" is not the same as `nu` in the inbox.
+- **The run stopped with an error:** do step 5 in window 2 again. It continues with the email where it stopped.
 - **Back to the made-up emails:** run `Remove-Item Env:INBOX_FILE`, then continue from step 3.
-- **Another inbox overwrites the result.** Copy the files in `output/` first if you want to keep them.
+
+## Where the results are
+
+Everything the flow makes is in the `output/` folder. Git ignores this folder, so the results stay on this computer.
+
+| File | What it is |
+|---|---|
+| `output/board.html` | The triage board: the page for Ruben, with what to do today, this week and later |
+| `output/output.json` | The data behind the board: one entry per email. `choices.md` explains every field |
+
+Open the board in your browser:
+
+```powershell
+Start-Process output/board.html
+```
+
+- **Both files are replaced by every new run.** Copy them to another folder first if you want to keep them.
+- **The board is made at the very end.** If a run stopped with an error, `output.json` has only the emails that were finished, and `board.html` is still the one from the run before.
