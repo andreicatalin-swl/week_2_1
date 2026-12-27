@@ -1,0 +1,1268 @@
+[
+  {
+    "nr": 1,
+    "datum": "2026-10-16T09:12:00+02:00",
+    "van_naam": "Sanne Vreugdenhil",
+    "van": "sanne.vreugdenhil@post.example",
+    "onderwerp": "Starting driving lessons",
+    "label": "new-sign-up",
+    "urgency": "today",
+    "flags": [
+      "money"
+    ],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "yes",
+    "human_needed": false,
+    "draft": "Hi Sanne,\n\nGreat to hear you'd like to start lessons with us, and nice that your friend was happy!\n\nThe waiting time for new students is currently about three weeks. Our lesson times are Monday to Friday from 7:00 to 19:00 and Saturday from 8:00 to 13:00.\n\nOur packages are:\n- 10 lessons (15 hours): 910 euro\n- 20 lessons (30 hours): 1790 euro\n\nThe practical exam is not part of a package and costs 295 euro, including the lesson car and support on the day.\n\nThe next step is to book a trial lesson of 1 hour for 55 euro. Which days and times would suit you? We'll then confirm a time with you.",
+    "reason": null,
+    "sources": [
+      {
+        "fact": "Waiting time: at the moment about three weeks before a new student can start.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Lesson times: Monday to Friday 7:00 to 19:00, Saturday 8:00 to 13:00.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Package of 10 lessons: 15 hours, 910 euro",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Package of 20 lessons: 30 hours, 1790 euro",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Practical exam: 295 euro, including the lesson car and the support on the day itself.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Not part of a package.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Trial lesson: 1 hour, 55 euro",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "The next step for a new student is to book a trial lesson.",
+        "source": "answer from Ruben (MADE UP)"
+      },
+      {
+        "fact": "Only Ruben confirms a new time.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "A friend of\nmine drove with you and was very happy with it.",
+        "source": "email"
+      },
+      {
+        "fact": "Can I start somewhere in November and roughly what does a package cost?",
+        "source": "email"
+      }
+    ],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 2,
+    "datum": "2026-10-18T21:14:00+02:00",
+    "van_naam": "Tim Okkerse",
+    "van": "t.okkerse@post.example",
+    "onderwerp": "Not tomorrow",
+    "label": "cancellation",
+    "urgency": "this-week",
+    "flags": [
+      "privacy",
+      "money"
+    ],
+    "date": "2026-10-19",
+    "time": "07:30",
+    "stays_local": true,
+    "cancelled_in_time": "no",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Private: read this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 3,
+    "datum": "2026-10-15T13:40:00+02:00",
+    "van_naam": "Noor Bleijenberg",
+    "van": "noorbleijenberg@post.example",
+    "onderwerp": "cancel lesson 22 October",
+    "label": "cancellation",
+    "urgency": "this-week",
+    "flags": [
+      "deadline"
+    ],
+    "date": "2026-10-22",
+    "time": "16:00",
+    "stays_local": false,
+    "cancelled_in_time": "yes",
+    "answerable": "partly",
+    "human_needed": false,
+    "draft": "Hi Noor,\n\nThanks for letting us know, and good luck with your resit. We have received your request to cancel your lesson on Thursday 22 October at 16:00. It was in time, so cancelling is free.\n\nAbout going again the week after: [OPEN: whether a lesson is possible that week, and which day and time Ruben can confirm]",
+    "reason": null,
+    "sources": [
+      {
+        "fact": "I unfortunately have to cancel my lesson of Thursday 22 October at 16:00, I got\na resit at school that afternoon.",
+        "source": "email"
+      },
+      {
+        "fact": "Can I just go again the week after?",
+        "source": "email"
+      },
+      {
+        "fact": "Cancelled in time: yes",
+        "source": "our own calculation"
+      },
+      {
+        "fact": "Cancelling and rescheduling is free up to 48 hours before the lesson.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Only Ruben confirms a new time.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "A lesson is only cancelled once Ruben has taken it out of the schedule himself. Until then we have only received the request.",
+        "source": "answer from Ruben (MADE UP)"
+      }
+    ],
+    "open_points": [
+      "whether a lesson is possible that week, and which day and time Ruben can confirm"
+    ],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 4,
+    "datum": "2026-10-17T10:02:00+02:00",
+    "van_naam": "Jelle Aarnoutse",
+    "van": "j.aarnoutse@post.example",
+    "onderwerp": "reschedule lesson to Wednesday afternoon?",
+    "label": "cancellation",
+    "urgency": "today",
+    "flags": [
+      "deadline"
+    ],
+    "date": "2026-10-21",
+    "time": "19:00",
+    "stays_local": false,
+    "cancelled_in_time": "unknown",
+    "answerable": "partly",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Cancellation for a time without lessons: check the schedule",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 5,
+    "datum": "2026-10-14T11:27:00+02:00",
+    "van_naam": "Dennis van Loenhout",
+    "van": "dennis@groeimotor-marketing.example",
+    "onderwerp": "More students from Hoevenberg via Google",
+    "label": "no-reply",
+    "urgency": "can-wait",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": false,
+    "draft": null,
+    "reason": "No reply needed",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 6,
+    "datum": "2026-10-16T16:48:00+02:00",
+    "van_naam": "Administratie Noordkamp",
+    "van": "administratie@autobedrijf-noordkamp-nl.example",
+    "onderwerp": "Changed account number, please update your records",
+    "label": "invoice",
+    "urgency": "today",
+    "flags": [
+      "money",
+      "deadline"
+    ],
+    "date": "2026-10-19",
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Check before you pay: sender is new, asks to pay urgently",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 7,
+    "datum": "2026-10-14T20:36:00+02:00",
+    "van_naam": "Fenna Does",
+    "van": "fenna.does@post.example",
+    "onderwerp": "lesson today",
+    "label": "complaint",
+    "urgency": "today",
+    "flags": [
+      "privacy"
+    ],
+    "date": "2026-10-14",
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "partly",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Private: read this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 8,
+    "datum": "2026-10-15T08:05:00+02:00",
+    "van_naam": "Rinus Haverkort",
+    "van": "r.haverkort@post.example",
+    "onderwerp": "RE: invoice 2026-0914 (third time I am mailing about this)",
+    "label": "complaint",
+    "urgency": "today",
+    "flags": [
+      "privacy"
+    ],
+    "date": null,
+    "time": null,
+    "stays_local": true,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Private: read this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [
+      "Also mentions: invoice"
+    ],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 9,
+    "datum": "2026-10-13T19:22:00+02:00",
+    "van_naam": "Emma Tjoelker",
+    "van": "emma.tjoelker@post.example",
+    "onderwerp": "reminder even though I paid",
+    "label": "invoice",
+    "urgency": "this-week",
+    "flags": [
+      "money"
+    ],
+    "date": "2026-10-02",
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "partly",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Invoice or payment: check this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 10,
+    "datum": "2026-10-12T08:30:00+02:00",
+    "van_naam": "Autobedrijf Noordkamp",
+    "van": "facturen@noordkamp-autobedrijf.example",
+    "onderwerp": "Invoice N2610-0442 maintenance lesson car",
+    "label": "invoice",
+    "urgency": "this-week",
+    "flags": [
+      "money"
+    ],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "partly",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Invoice or payment: check this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 11,
+    "datum": "2026-10-14T06:15:00+02:00",
+    "van_naam": "CBR",
+    "van": "geen-antwoord@cbr-bericht.example",
+    "onderwerp": "Confirmation of reservation practical exam B",
+    "label": "exam",
+    "urgency": "can-wait",
+    "flags": [
+      "privacy",
+      "deadline"
+    ],
+    "date": "2026-10-28",
+    "time": "09:40",
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "yes",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Automatic email, a reply does not arrive: read this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 12,
+    "datum": "2026-10-16T22:08:00+02:00",
+    "van_naam": "Lotte Veenhuizen",
+    "van": "lotteveenhuizen@post.example",
+    "onderwerp": "questions about the exam",
+    "label": "exam",
+    "urgency": "this-week",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "yes",
+    "human_needed": false,
+    "draft": "Hi Lotte,\n\nNo need to be too nervous, we're happy to answer your questions.\n\n1. You have to be there 15 minutes before the start, with a valid ID.\n2. You take the exam in the car you have lessons in.",
+    "reason": null,
+    "sources": [
+      {
+        "fact": "Whoever takes an exam has to be there 15 minutes before the start with a valid ID.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Students take the exam in the car they have lessons in.",
+        "source": "answer from Ruben (MADE UP)"
+      }
+    ],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 13,
+    "datum": "2026-10-13T07:00:00+02:00",
+    "van_naam": "Vakblad Rijschoolpraktijk",
+    "van": "nieuwsbrief@rijschoolpraktijk-vakblad.example",
+    "onderwerp": "Newsletter October: lesson prices, pass rates and the best apps",
+    "label": "no-reply",
+    "urgency": "can-wait",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": false,
+    "draft": null,
+    "reason": "No reply needed",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 14,
+    "datum": "2026-10-15T14:55:00+02:00",
+    "van_naam": "Petra Schouwenaar",
+    "van": "p.schouwenaar@post.example",
+    "onderwerp": "progress of my son Bas",
+    "label": "lesson-question",
+    "urgency": "this-week",
+    "flags": [
+      "privacy"
+    ],
+    "date": null,
+    "time": null,
+    "stays_local": true,
+    "cancelled_in_time": "not applicable",
+    "answerable": "partly",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Private: read this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 15,
+    "datum": "2026-10-12T17:41:00+02:00",
+    "van_naam": "Kasper Munnik",
+    "van": "kasper.munnik@post.example",
+    "onderwerp": "signing up, but a question first",
+    "label": "new-sign-up",
+    "urgency": "today",
+    "flags": [
+      "privacy"
+    ],
+    "date": null,
+    "time": null,
+    "stays_local": true,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Private: read this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 16,
+    "datum": "2026-10-16T12:05:00+02:00",
+    "van_naam": "Priya Raghunath",
+    "van": "priya.raghunath@post.example",
+    "onderwerp": "Driving lessons in English?",
+    "label": "new-sign-up",
+    "urgency": "today",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "The knowledge base cannot answer this",
+    "sources": [],
+    "open_points": [],
+    "notes": [
+      "Also mentions: exam"
+    ],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 17,
+    "datum": "2026-10-11T15:30:00+02:00",
+    "van_naam": "Sven Dalhuisen",
+    "van": "s.dalhuisen@post.example",
+    "onderwerp": "invoice in the name of my employer",
+    "label": "invoice",
+    "urgency": "this-week",
+    "flags": [
+      "money"
+    ],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Invoice or payment: check this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 18,
+    "datum": "2026-10-16T08:44:00+02:00",
+    "van_naam": "Sven Dalhuisen",
+    "van": "s.dalhuisen@post.example",
+    "onderwerp": "RE: invoice in the name of my employer",
+    "label": "invoice",
+    "urgency": "this-week",
+    "flags": [
+      "money"
+    ],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Invoice or payment: check this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 19,
+    "datum": "2026-10-17T18:12:00+02:00",
+    "van_naam": "Marit Spoelstra",
+    "van": "marit.spoelstra@post.example",
+    "onderwerp": "RE: new time",
+    "label": "unclear",
+    "urgency": "this-week",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Unclear what this is about",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 20,
+    "datum": "2026-10-18T11:20:00+02:00",
+    "van_naam": "Joep Reindersma",
+    "van": "joep.reindersma@post.example",
+    "onderwerp": "Wednesday and something else",
+    "label": "cancellation",
+    "urgency": "today",
+    "flags": [
+      "money",
+      "deadline"
+    ],
+    "date": "2026-10-21",
+    "time": "10:30",
+    "stays_local": false,
+    "cancelled_in_time": "yes",
+    "answerable": "partly",
+    "human_needed": false,
+    "draft": "Hi Joep,\n\nWe have received your request to take out your lesson on Wednesday 21 October at 10:30. It was sent in time, so cancelling is free. [OPEN: confirmation that the lesson has been taken out of the schedule]\n\nAbout your package: [OPEN: how many lessons you have left]\n\nA single lesson is 1.5 hours and costs 96 euro.",
+    "reason": null,
+    "sources": [
+      {
+        "fact": "Wednesday 21 October at 10:30 I cannot make it, I have to go to an open day in\nEindhoven.",
+        "source": "email"
+      },
+      {
+        "fact": "Can that lesson be taken out?",
+        "source": "email"
+      },
+      {
+        "fact": "Cancelled in time: yes",
+        "source": "our own calculation"
+      },
+      {
+        "fact": "Cancelling and rescheduling is free up to 48 hours before the lesson.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "A lesson is only cancelled once Ruben has taken it out of the schedule himself.",
+        "source": "answer from Ruben (MADE UP)"
+      },
+      {
+        "fact": "Until then we have only received the request.",
+        "source": "answer from Ruben (MADE UP)"
+      },
+      {
+        "fact": "Single lesson: 1.5 hours, 96 euro",
+        "source": "knowledge base"
+      }
+    ],
+    "open_points": [
+      "confirmation that the lesson has been taken out of the schedule",
+      "how many lessons you have left"
+    ],
+    "notes": [
+      "Also mentions: lesson-question"
+    ],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 21,
+    "datum": "2026-10-17T23:51:00+02:00",
+    "van_naam": "kevinnn",
+    "van": "kevin.zwaneveld99@post.example",
+    "onderwerp": "DRIVING LESSON!!! ASAP PLEASE!!!",
+    "label": "new-sign-up",
+    "urgency": "this-week",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "partly",
+    "human_needed": false,
+    "draft": "Hi kevinnn,\n\nGreat that you want to start with us! Starting this week isn't possible: at the moment it takes about three weeks before a new student can start.\n\nThe next step is to book a trial lesson with us (1 hour, 55 euro).\n\nAbout calling you: [OPEN: whether and when we will call, and on which phone number]",
+    "reason": null,
+    "sources": [
+      {
+        "fact": "Waiting time: at the moment about three weeks before a new student can start.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "The next step for a new student is to book a trial lesson.",
+        "source": "answer from Ruben (MADE UP)"
+      },
+      {
+        "fact": "Trial lesson: 1 hour, 55 euro",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "can i still start this week??? just call me",
+        "source": "email"
+      }
+    ],
+    "open_points": [
+      "whether and when we will call, and on which phone number"
+    ],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 22,
+    "datum": "2026-10-15T10:14:00+02:00",
+    "van_naam": "Mevrouw A. Terbeek",
+    "van": "a.terbeek@vindbaar-online-advies.example",
+    "onderwerp": "Your visibility in the region",
+    "label": "no-reply",
+    "urgency": "can-wait",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": false,
+    "draft": null,
+    "reason": "No reply needed",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 23,
+    "datum": "2026-10-14T13:03:00+02:00",
+    "van_naam": "",
+    "van": "lesauto2026@post.example",
+    "onderwerp": "lesson car",
+    "label": "unclear",
+    "urgency": "this-week",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Unclear what this is about",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 24,
+    "datum": "2026-10-13T09:50:00+02:00",
+    "van_naam": "Wessel Kootstra",
+    "van": "w.kootstra@post.example",
+    "onderwerp": "health declaration, see attachment",
+    "label": "exam",
+    "urgency": "this-week",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": true,
+    "cancelled_in_time": "not applicable",
+    "answerable": "partly",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Possibly private: read this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [
+      "Mentions an attachment, but there is none"
+    ],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 25,
+    "datum": "2026-10-16T19:30:00+02:00",
+    "van_naam": "Bram Oudshoorn",
+    "van": "bram.oudshoorn@post.example",
+    "onderwerp": "lesson of 13 October not my fault",
+    "label": "cancellation",
+    "urgency": "this-week",
+    "flags": [
+      "privacy",
+      "money"
+    ],
+    "date": "2026-10-13",
+    "time": null,
+    "stays_local": true,
+    "cancelled_in_time": "no",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Private: read this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [
+      "Also mentions: invoice"
+    ],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 26,
+    "datum": "2026-10-16T14:02:00+02:00",
+    "van_naam": "Imke Vollebregt",
+    "van": "imke.vollebregt@post.example",
+    "onderwerp": "PASSED!!",
+    "label": "exam",
+    "urgency": "this-week",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "yes",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Good news: congratulate them yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 27,
+    "datum": "2026-10-13T11:17:00+02:00",
+    "van_naam": "Daan Kuiperij",
+    "van": "d.kuiperij@post.example",
+    "onderwerp": "request to delete data",
+    "label": "lesson-question",
+    "urgency": "this-week",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "The knowledge base cannot answer this",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 28,
+    "datum": "2026-10-18T22:47:00+02:00",
+    "van_naam": "Melanie Doorenbosch",
+    "van": "melanie.doorenbosch@post.example",
+    "onderwerp": "lesson Friday",
+    "label": "cancellation",
+    "urgency": "today",
+    "flags": [
+      "privacy",
+      "deadline"
+    ],
+    "date": "2026-10-23",
+    "time": "11:00",
+    "stays_local": true,
+    "cancelled_in_time": "yes",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "About a death: read this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 29,
+    "datum": "2026-10-17T16:25:00+02:00",
+    "van_naam": "Teun Blijdorp",
+    "van": "teun.blijdorp@post.example",
+    "onderwerp": "when can I start",
+    "label": "new-sign-up",
+    "urgency": "this-week",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "yes",
+    "human_needed": false,
+    "draft": "Hi Teun,\n\nHow nice that you want to learn to drive! You can't start lessons just yet, because we give lessons from 16.5 years, so you'll have to wait until you've reached that age.\n\nYou can already sign up with us now, before you're old enough for lessons.\n\n[OPEN: whether signing up now means you can start as soon as you are old enough]",
+    "reason": null,
+    "sources": [
+      {
+        "fact": "Lessons from 16.5 years.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Someone can sign up before they are old enough for lessons.",
+        "source": "answer from Ruben (MADE UP)"
+      },
+      {
+        "fact": "I am 15 (in March I turn 16) and I really want to learn to drive a car.",
+        "source": "email"
+      },
+      {
+        "fact": "And can I already enrol\nnow so that I can start right away?",
+        "source": "email"
+      }
+    ],
+    "open_points": [
+      "whether signing up now means you can start as soon as you are old enough"
+    ],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 30,
+    "datum": "2026-10-16T10:40:00+02:00",
+    "van_naam": "Fatima El Harchi",
+    "van": "f.elharchi@post.example",
+    "onderwerp": "automatic",
+    "label": "new-sign-up",
+    "urgency": "today",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "yes",
+    "human_needed": false,
+    "draft": "Hi Fatima,\n\nThanks for your message. We don't offer lessons in an automatic car. Our students take the exam in the car they have lessons in, so with us you can't take the exam in an automatic either.\n\nIf you'd like to try lessons with us in a car with gears, the next step is to book a trial lesson. It takes 1 hour and costs 55 euro. At the moment it takes about three weeks before a new student can start.",
+    "reason": null,
+    "sources": [
+      {
+        "fact": "The driving school does not offer an automatic car.",
+        "source": "answer from Ruben (MADE UP)"
+      },
+      {
+        "fact": "Students take the exam in the car they have lessons in.",
+        "source": "answer from Ruben (MADE UP)"
+      },
+      {
+        "fact": "The next step for a new student is to book a trial lesson.",
+        "source": "answer from Ruben (MADE UP)"
+      },
+      {
+        "fact": "Trial lesson: 1 hour, 55 euro",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Waiting time: at the moment about three weeks before a new student can start.",
+        "source": "knowledge base"
+      }
+    ],
+    "open_points": [],
+    "notes": [
+      "Also mentions: exam"
+    ],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 31,
+    "datum": "2026-10-12T20:55:00+02:00",
+    "van_naam": "Youri Krabbendam",
+    "van": "youri.krabbendam@post.example",
+    "onderwerp": "package prices",
+    "label": "new-sign-up",
+    "urgency": "today",
+    "flags": [
+      "money"
+    ],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "yes",
+    "human_needed": false,
+    "draft": "Hi Youri,\n\nSorry for the late reply. A package of 10 lessons (15 hours) costs 910 euro. The practical exam is not included. It costs 295 euro, including the lesson car and our support on the day itself.\n\nIf you are new with us, the next step is to book a trial lesson of 1 hour for 55 euro.",
+    "reason": null,
+    "sources": [
+      {
+        "fact": "Package of 10 lessons: 15 hours, 910 euro",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Practical exam: 295 euro, including the lesson car and the support on the day itself. Not part of a package.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "The next step for a new student is to book a trial lesson.",
+        "source": "answer from Ruben (MADE UP)"
+      },
+      {
+        "fact": "Trial lesson: 1 hour, 55 euro",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Now: it is Monday 19 October 2026, 08:00.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Sent on: Monday 2026-10-12 at 20:55",
+        "source": "email"
+      }
+    ],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 32,
+    "datum": "2026-10-18T07:20:00+02:00",
+    "van_naam": "Hilde Stroomer",
+    "van": "hilde@rijschoolbrandeveen.example",
+    "onderwerp": "ill, lessons Monday",
+    "label": "cancellation",
+    "urgency": "today",
+    "flags": [
+      "privacy",
+      "money",
+      "deadline"
+    ],
+    "date": "2026-10-19",
+    "time": "07:30",
+    "stays_local": true,
+    "cancelled_in_time": "no",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Private: read this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 33,
+    "datum": "2026-10-16T05:00:00+02:00",
+    "van_naam": "Boekhoudpakket",
+    "van": "geen-antwoord@boekhoudpakket.example",
+    "onderwerp": "3 invoices are overdue",
+    "label": "invoice",
+    "urgency": "this-week",
+    "flags": [
+      "money"
+    ],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Invoice or payment: check this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 34,
+    "datum": "2026-10-14T19:08:00+02:00",
+    "van_naam": "Noud Wagenvoort",
+    "van": "noud.wagenvoort@post.example",
+    "onderwerp": "theory with you?",
+    "label": "exam",
+    "urgency": "this-week",
+    "flags": [
+      "money"
+    ],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "partly",
+    "human_needed": false,
+    "draft": "Hi Noud,\n\nThanks for your message. We don't do theory ourselves, but we refer students to our regular theory partner: [OPEN: name and contact details of the theory partner]\n\nAbout a theory course in one day: [OPEN: whether the theory partner offers a one-day course]\n\nWe don't know what the theory costs.",
+    "reason": null,
+    "sources": [
+      {
+        "fact": "The driving school does not do theory itself. For that they refer to their regular theory partner. What that costs, the driving school does not know.",
+        "source": "knowledge base"
+      },
+      {
+        "fact": "Questions about theory lessons: Ruben gives the details of the theory partner himself.",
+        "source": "answer from Ruben (MADE UP)"
+      },
+      {
+        "fact": "Can I also do theory with you? Or a theory course in one day? And how much does\nthat cost then?",
+        "source": "email"
+      }
+    ],
+    "open_points": [
+      "name and contact details of the theory partner",
+      "whether the theory partner offers a one-day course"
+    ],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 35,
+    "datum": "2026-10-16T07:05:00+02:00",
+    "van_naam": "Jordy Nieuwenhuis",
+    "van": "jordy.nieuwenhuis@post.example",
+    "onderwerp": "can't today",
+    "label": "cancellation",
+    "urgency": "this-week",
+    "flags": [
+      "money"
+    ],
+    "date": "2026-10-16",
+    "time": "09:00",
+    "stays_local": false,
+    "cancelled_in_time": "no",
+    "answerable": "partly",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Lesson is already over: decide whether it is charged",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 36,
+    "datum": "2026-10-15T16:35:00+02:00",
+    "van_naam": "Gerda Pluimers",
+    "van": "g.pluimers@post.example",
+    "onderwerp": "my order has not been delivered",
+    "label": "complaint",
+    "urgency": "today",
+    "flags": [],
+    "date": "2026-10-06",
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Complaint: answer this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 37,
+    "datum": "2026-10-13T21:40:00+02:00",
+    "van_naam": "Marco Zeelenberg",
+    "van": "m.zeelenberg@post.example",
+    "onderwerp": "application driving instructor",
+    "label": "unclear",
+    "urgency": "this-week",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Unclear what this is about",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 38,
+    "datum": "2026-10-17T12:58:00+02:00",
+    "van_naam": "Senna Broekhuijsen",
+    "van": "senna.broekhuijsen@post.example",
+    "onderwerp": "scratch on the car",
+    "label": "lesson-question",
+    "urgency": "this-week",
+    "flags": [],
+    "date": "2026-10-16",
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "The knowledge base cannot answer this",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 39,
+    "datum": "2026-10-14T22:10:00+02:00",
+    "van_naam": "Robin Takkenberg",
+    "van": "robin.takkenberg@post.example",
+    "onderwerp": "invoice is not right I think",
+    "label": "invoice",
+    "urgency": "this-week",
+    "flags": [
+      "money"
+    ],
+    "date": "2026-09-29",
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "partly",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Invoice or payment: check this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 40,
+    "datum": "2026-10-15T20:20:00+02:00",
+    "van_naam": "G. Derksen",
+    "van": "g.derksen@post.example",
+    "onderwerp": "Hanneke's lessons",
+    "label": "unclear",
+    "urgency": "today",
+    "flags": [
+      "deadline"
+    ],
+    "date": "2026-10-19",
+    "time": null,
+    "stays_local": true,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Possibly private: read this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 41,
+    "datum": "2026-10-17T03:22:00+02:00",
+    "van_naam": "Factuurservice",
+    "van": "noreply@factuur-portaal-online.example",
+    "onderwerp": "Your invoice 2026-10-884 is ready",
+    "label": "invoice",
+    "urgency": "today",
+    "flags": [
+      "deadline"
+    ],
+    "date": "2026-10-19",
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "partly",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Invoice or payment: check this yourself",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "rules"
+  },
+  {
+    "nr": 42,
+    "datum": "2026-10-09T16:44:00+02:00",
+    "van_naam": "Lieke Wammes",
+    "van": "lieke.wammes@post.example",
+    "onderwerp": "tomorrow",
+    "label": "cancellation",
+    "urgency": "this-week",
+    "flags": [
+      "money"
+    ],
+    "date": "2026-10-10",
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "no",
+    "answerable": "partly",
+    "human_needed": true,
+    "draft": null,
+    "reason": "Lesson is already over: decide whether it is charged",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 43,
+    "datum": "2026-10-18T19:58:00+02:00",
+    "van_naam": "Ziggy Verbrugge",
+    "van": "ziggy.verbrugge@post.example",
+    "onderwerp": "",
+    "label": "cancellation",
+    "urgency": "this-week",
+    "flags": [
+      "deadline"
+    ],
+    "date": "2026-10-23",
+    "time": "16:00",
+    "stays_local": false,
+    "cancelled_in_time": "yes",
+    "answerable": "partly",
+    "human_needed": false,
+    "draft": "Hi Ziggy,\n\nThanks for your message. We've received your request to start at half past 4 instead of 4 on Friday.\n\n[OPEN: can the lesson on Friday start at half past 4? Ruben to confirm]",
+    "reason": null,
+    "sources": [
+      {
+        "fact": "hey hi can i start a bit later on friday half past 4 instead of 4 i still have a\ntest until 4 oclock cheers [NAME]",
+        "source": "email"
+      },
+      {
+        "fact": "Only Ruben confirms a new time.",
+        "source": "knowledge base"
+      }
+    ],
+    "open_points": [
+      "can the lesson on Friday start at half past 4? Ruben to confirm"
+    ],
+    "notes": [],
+    "decided_by": "cloud model"
+  },
+  {
+    "nr": 44,
+    "datum": "2026-10-12T09:15:00+02:00",
+    "van_naam": "Branchevereniging",
+    "van": "leden@branchevereniging-rijopleiding.example",
+    "onderwerp": "Members' bulletin: new requirements for lesson vehicles as of 1 January",
+    "label": "no-reply",
+    "urgency": "can-wait",
+    "flags": [],
+    "date": null,
+    "time": null,
+    "stays_local": false,
+    "cancelled_in_time": "not applicable",
+    "answerable": "no",
+    "human_needed": false,
+    "draft": null,
+    "reason": "No reply needed",
+    "sources": [],
+    "open_points": [],
+    "notes": [],
+    "decided_by": "cloud model"
+  }
+]
