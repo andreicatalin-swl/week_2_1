@@ -77,6 +77,17 @@ Press Ctrl+C in window 1. In window 2:
 docker compose stop
 ```
 
+## Stop on an error, or continue
+
+The setting `stop_on_error` decides what happens when Claude gives no answer, or an answer that fails a check. It is off.
+
+- **Off (`false`):** the run continues. If sorting failed, the email keeps the result from the rules. If drafting failed, it goes to Ruben without a draft. This also works when the gateway is not running.
+- **On (`true`):** the run stops and shows the error. Useful while testing.
+
+To change it, open `workflow.json`, find `"name": "stop_on_error"` and change `false` to `true` (or back) on the line below it. Save the file, then do steps 4 and 5 in window 2 again.
+
+Some errors always stop the run, for example a fact the flow calculates with that is missing in `knowledge_base.md`.
+
 ## Good to know
 
 - **Error `the gateway gave no answer`:** the gateway in window 1 is not running.
