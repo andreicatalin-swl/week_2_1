@@ -68,7 +68,7 @@
             {
               "id": "a1",
               "name": "stop_on_error",
-              "value": true,
+              "value": false,
               "type": "boolean"
             },
             {
