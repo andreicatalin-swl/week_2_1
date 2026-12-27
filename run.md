@@ -67,7 +67,13 @@ This takes roughly 5 to 10 seconds per email and shows nothing until it is done.
 
 You can also run it in the browser: open [the workflow](http://localhost:5678/workflow/BrandeveenTriage) and click **Execute** at the bottom. The first time, n8n asks you to create an owner account. It only exists on this computer, so the email can be made up.
 
-**6. Look at the result:** `output/output.json`, with one entry per email.
+**6. Look at the result.** `output/board.html` is the triage board. Open it in your browser:
+
+```powershell
+Start-Process output/board.html
+```
+
+The data behind it is in `output/output.json`, with one entry per email.
 
 ## Stop
 
@@ -81,4 +87,4 @@ docker compose stop
 
 - **Error `the gateway gave no answer`:** the gateway in window 1 is not running.
 - **Back to the made-up emails:** run `Remove-Item Env:INBOX_FILE`, then continue from step 3.
-- **Another inbox overwrites the result.** Copy `output/output.json` first if you want to keep it.
+- **Another inbox overwrites the result.** Copy the files in `output/` first if you want to keep them.

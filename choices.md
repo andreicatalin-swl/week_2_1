@@ -25,12 +25,11 @@ The flow sorts every email and writes a draft for the easy ones. It cannot send 
 
 | Field | Comment |
 |---|---|
-| `nr` | copied from the input |
-| `van_naam` | copied from the input |
-| `onderwerp` | copied from the input |
+| `nr`, `datum`, `van_naam`, `van`, `onderwerp` | copied from the input |
 | `label` | one of the eight labels |
 | `urgency` | `today`, `this-week` or `can-wait` |
 | `flags` | zero or more of `privacy`, `money` and `deadline` |
+| `date`, `time` | of the lesson, exam or payment, or `null` |
 | `stays_local` | true if the email may not go to the cloud model |
 | `cancelled_in_time` | yes, no, unknown or not applicable |
 | `answerable` | yes, partly or no |
@@ -195,6 +194,14 @@ We choose per kind, not per email. To judge an email separately, the model would
 - **Payment status:** whether an invoice has been paid.
 - **The list of students:** whether someone is really a student.
 - **Emails from before 9 October:** what was agreed earlier.
+
+## 7. The triage board
+
+The last step of the flow turns the output into one page, `output/board.html`. Nobody edits it by hand, so it always shows what the flow did.
+
+- **Order:** today, this week, can wait. In each list the soonest date comes first, then whoever has waited longest.
+- **Drafts:** open points are marked, and the sources are right below, so Ruben can check that nothing was made up.
+- **Not on the board:** a send button, and the full text of the emails. The page will be online, and some emails are about someone's health.
 
 ## Questions for Ruben
 
