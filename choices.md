@@ -29,17 +29,17 @@ The flow sorts every email and writes a draft for the easy ones. It cannot send 
 | `van_naam` | copied from the input |
 | `onderwerp` | copied from the input |
 | `label` | one of the eight labels |
-| `urgency` | `vandaag`, `deze-week` or `kan-wachten` |
-| `flags` | zero or more of `privacy`, `geld` and `termijn` |
-| `blijft_lokaal` | true if the email may not go to the cloud model |
-| `cancelled_in_time` | yes, no, unknown or not applicable |
-| `answerable` | yes, partly or no |
-| `mens_nodig` | true if Ruben has to write the reply himself |
-| `draft` | the prepared reply, or `null` |
-| `reason` | why there is no draft, or `null` |
-| `sources` | where each fact in the draft comes from |
-| `open_points` | facts that are still missing in the draft |
-| `decided_by` | rules or cloud model |
+| `urgentie` | urgency: `vandaag` (today), `deze-week` (this week) or `kan-wachten` (can wait) |
+| `vlaggen` | flags: zero or more of `privacy`, `geld` (money) and `termijn` (deadline) |
+| `blijft_lokaal` | stays local: true if the email may not go to the cloud model |
+| `op_tijd_afgezegd` | cancelled in time: `ja` (yes), `nee` (no), `onbekend` (unknown) or `nvt` (not applicable) |
+| `beantwoordbaar` | answerable: `ja` (yes), `deels` (partly) or `nee` (no) |
+| `mens_nodig` | human needed: true if Ruben has to write the reply himself |
+| `concept` | draft: the prepared reply, or `null` |
+| `reden` | reason: why there is no draft, or `null` |
+| `bronnen` | sources: where each fact in the draft comes from |
+| `open_punten` | open points: facts that are still missing in the draft |
+| `beslist_door` | decided by: `regels` (rules) or `cloudmodel` |
 
 ## The workflow
 
@@ -165,7 +165,7 @@ Some emails have their own rule:
 | Good news, such as a passed exam | Ruben wants to congratulate students himself |
 | Spam and automatic emails | No reply needed. This is the only kind Ruben can skip |
 
-All other emails get a draft. Every fact in it names its source: the knowledge base, the email or an answer from Ruben. A missing fact stays visible, for example `[OPEN: new time, Ruben confirms]`.
+All other emails get a draft. Every fact in it names its source: the knowledge base, the email or an answer from Ruben. A missing fact stays visible, for example `[OPEN: nieuwe tijd, Ruben bevestigt]` (new time, Ruben confirms).
 
 ## 4. What does not go to the cloud model
 
