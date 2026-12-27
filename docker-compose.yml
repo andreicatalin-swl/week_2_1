@@ -1,0 +1,23 @@
+# Runs n8n on http://localhost:5678. Start it with: docker compose up -d
+# By default it uses the made-up emails in test_inbox.json.
+# Set INBOX_FILE to use another inbox. The inbox is read-only, so it can never be changed.
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:3.7.6
+    ports:
+      - "127.0.0.1:5678:5678"
+    environment:
+      TZ: Europe/Amsterdam
+      GENERIC_TIMEZONE: Europe/Amsterdam
+      NODE_FUNCTION_ALLOW_BUILTIN: fs # lets the Code nodes read and write the files below
+      N8N_DIAGNOSTICS_ENABLED: "false"
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - { type: bind, source: "${INBOX_FILE:-./test_inbox.json}", target: /data/inbox.json, read_only: true }
+      - { type: bind, source: ./knowledge_base.md, target: /data/knowledge_base.md, read_only: true }
+      - { type: bind, source: ./ruben_answers.md, target: /data/ruben_answers.md, read_only: true }
+      - { type: bind, source: ./workflow.json, target: /data/workflow.json, read_only: true }
+      - ./output:/data/output
+
+volumes:
+  n8n_data:

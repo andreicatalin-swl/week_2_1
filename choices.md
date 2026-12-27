@@ -122,13 +122,13 @@ This step decides using only the attributes from step 1. It adds one itself: `me
 | `nieuwe-aanmelding` (sign-up) | "ik wil beginnen met rijles" | "proefles", "pakket", "prijs" |
 | `lesvraag` (lesson question) | "vraag over mijn volgende les" | "les", "instructeur" |
 | `afzegging` (cancellation) | "afzeggen" or "verzetten" with a lesson date | "annuleren", "ziek" |
-| `examen` (exam) | sender `cbr.nl`, "praktijkexamen" | "examen", "geslaagd" |
+| `examen` (exam) | a sender from the CBR, "praktijkexamen" | "examen", "geslaagd" |
 | `factuur` (invoice) | "factuurnummer", "aanmaning" | "betalen", "kosten" |
 | `klacht` (complaint) | "klacht", "ik ben ontevreden" | "jammer", "alweer" |
 | `geen-antwoord` (no reply) | "automatisch antwoord" in the subject | "uitschrijven", `noreply@` sender |
 | `onduidelijk` (unclear) | "sollicitatie", empty email | everything we cannot place |
 
-A signal from the last column never decides alone. The rules then answer `onduidelijk`, and the cloud model may choose a better label.
+A signal from the last column never decides alone. Two different ones for the same label do. Otherwise the rules answer `onduidelijk`, and the cloud model may choose a better label.
 
 If an email has two subjects, a complaint wins, otherwise the most urgent one. The line mentions the other subject.
 
