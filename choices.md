@@ -130,11 +130,11 @@ This step decides using only the attributes from step 1. It adds one itself: "hu
 
 A signal from the last column never decides alone. Two different ones for the same label do. Otherwise the rules answer `unclear`, and the cloud model may choose a better label.
 
-If an email has two subjects, a complaint wins, otherwise the most urgent one. The line mentions the other subject.
+If an email has two subjects, a complaint wins, otherwise the most urgent one. The line mentions the other subject. A payment request is never `no-reply`, even if the model says so.
 
 ## 2. Urgency
 
-Code always calculates the urgency, never the model. "Now" is Monday 19 October 2026, 08:00 (`nu` in `inbox.json`). The question is: does Ruben still have 48 hours if he waits?
+Code always calculates the urgency, never the model. "Now" is Monday 19 October 2026, 08:00 (`nu` in `inbox.json`, and in the knowledge base for the model). The question is: does Ruben still have 48 hours if he waits?
 
 | Date of the lesson, exam or payment | Urgency |
 |---|---|
@@ -147,7 +147,7 @@ Some emails have their own rule:
 
 - **Complaints, a death, suspicious payment requests, cancellations without a date:** always `today`.
 - **Sign-ups:** `today` if they would otherwise wait three days or more, because by then they have chosen another school.
-- **Lessons that are already over:** `this-week`. Only the payment is left to settle.
+- **Lessons and payment dates that are already over:** `this-week`. Only the payment is left to settle. If an email lists several lessons, the last one counts.
 - **No reply needed:** `can-wait`.
 
 **Does the student have to pay?** We count from the moment the email **arrived**, not from when Ruben reads it. Otherwise students pay for his full inbox. An email from Saturday 10:00 that cancels a lesson on Monday 14:00 is 52 hours ahead, so it is free.
@@ -165,7 +165,7 @@ Some emails have their own rule:
 | Good news, such as a passed exam | Ruben wants to congratulate students himself |
 | Spam and automatic emails | No reply needed. This is the only kind Ruben can skip |
 
-All other emails get a draft. Every fact in it names its source: the knowledge base, the email or an answer from Ruben. A missing fact stays visible, for example `[OPEN: new time, Ruben confirms]`.
+All other emails get a draft. Every fact in it names its source: the knowledge base, the email, an answer from Ruben or our own 48-hour calculation. A missing fact stays visible, for example `[OPEN: new time, Ruben confirms]`.
 
 ## 4. What does not go to the cloud model
 

@@ -4,6 +4,7 @@ Times, prices and rules are copied from the case. A draft may only use facts fro
 
 ## Times
 
+- Now: it is Monday 19 October 2026, 08:00.
 - Lesson times: Monday to Friday 7:00 to 19:00, Saturday 8:00 to 13:00. Not on Sunday.
 - Office: Anja is there on Tuesday from 9:00 to 15:00. Outside that, the administration does not happen.
 - Waiting time: at the moment about three weeks before a new student can start.
