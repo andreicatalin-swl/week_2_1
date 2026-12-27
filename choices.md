@@ -194,21 +194,27 @@ We choose per kind, not per email. To judge an email separately, the model would
 
 ## Questions for Ruben
 
+> **These answers are made up. They do not come from Ruben.** He has not answered yet, and we only use them to build and test the flow. They must be replaced by his real answers before the final run.
+
 **Part 1: how the flow should work**
 
-1. May an outside AI service read most of your emails?
-2. From which moment does the 48-hour rule count?
-3. Which emails do you always want to answer yourself?
-4. Which emails can't wait until tomorrow?
-5. When should we warn you about an invoice?
-6. What should a new student do after asking about prices?
+| Question | Made-up answer |
+|---|---|
+| 1. May an outside AI service read most of your emails? | Yes |
+| 2. From which moment does the 48-hour rule count? | When the email arrives |
+| 3. Which emails do you always want to answer yourself? | Complaints, invoices and payments, late cancellations, job applications, passed exams |
+| 4. Which emails can't wait until tomorrow? | Complaints, suspicious invoices, new students who have waited almost three days, cancellations where I can still fill the slot |
+| 5. When should we warn you about an invoice? | The account number is different from last time, it asks me to pay urgently, or the sender is new |
+| 6. What should a new student do after asking about prices? | Book a trial lesson |
 
 **Part 2: missing facts**
 
 These answers improve the drafts, but only on these subjects. The knowledge base will never be complete, so the flow never guesses: a missing fact becomes an open point, or the email goes to Ruben.
 
-7. Do you offer an automatic car?
-8. Do students take the exam in the car they have lessons in?
-9. Can someone sign up before they are old enough for lessons?
-10. What should we tell students who ask about theory lessons?
-11. Can a student move an exam?
+| Question | Made-up answer |
+|---|---|
+| 7. Do you offer an automatic car? | No |
+| 8. Do students take the exam in the car they have lessons in? | Yes |
+| 9. Can someone sign up before they are old enough for lessons? | Yes |
+| 10. What should we tell students who ask about theory lessons? | I'll give them the details myself |
+| 11. Can a student move an exam? | I decide each time |
