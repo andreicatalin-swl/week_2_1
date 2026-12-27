@@ -65,7 +65,7 @@ docker compose exec -T -e N8N_RUNNERS_BROKER_PORT=5680 n8n n8n execute --id=Bran
 
 This takes roughly 5 to 10 seconds per email and shows nothing until it is done. Then you see `"status": "success"`, or the error that stopped it. (The port setting is there because n8n itself already uses the normal one.)
 
-You can also run it in the browser: open http://localhost:5678, open "Brandeveen email triage" and click **Execute workflow**.
+You can also run it in the browser: open [the workflow](http://localhost:5678/workflow/BrandeveenTriage) and click **Execute** at the bottom. The first time, n8n asks you to create an owner account. It only exists on this computer, so the email can be made up.
 
 **6. Look at the result:** `output/output.json`, with one entry per email.
 
