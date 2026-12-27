@@ -29,17 +29,17 @@ The flow sorts every email and writes a draft for the easy ones. It cannot send 
 | `van_naam` | copied from the input |
 | `onderwerp` | copied from the input |
 | `label` | one of the eight labels |
-| `urgentie` | urgency: `vandaag` (today), `deze-week` (this week) or `kan-wachten` (can wait) |
-| `vlaggen` | flags: zero or more of `privacy`, `geld` (money) and `termijn` (deadline) |
-| `blijft_lokaal` | stays local: true if the email may not go to the cloud model |
-| `op_tijd_afgezegd` | cancelled in time: `ja` (yes), `nee` (no), `onbekend` (unknown) or `nvt` (not applicable) |
-| `beantwoordbaar` | answerable: `ja` (yes), `deels` (partly) or `nee` (no) |
-| `mens_nodig` | human needed: true if Ruben has to write the reply himself |
-| `concept` | draft: the prepared reply, or `null` |
-| `reden` | reason: why there is no draft, or `null` |
-| `bronnen` | sources: where each fact in the draft comes from |
-| `open_punten` | open points: facts that are still missing in the draft |
-| `beslist_door` | decided by: `regels` (rules) or `cloudmodel` |
+| `urgency` | `today`, `this-week` or `can-wait` |
+| `flags` | zero or more of `privacy`, `money` and `deadline` |
+| `stays_local` | true if the email may not go to the cloud model |
+| `cancelled_in_time` | yes, no, unknown or not applicable |
+| `answerable` | yes, partly or no |
+| `human_needed` | true if Ruben has to write the reply himself |
+| `draft` | the prepared reply, or `null` |
+| `reason` | why there is no draft, or `null` |
+| `sources` | where each fact in the draft comes from |
+| `open_points` | facts that are still missing in the draft |
+| `decided_by` | rules or cloud model |
 
 ## The workflow
 
@@ -74,14 +74,14 @@ Every email gets a complete set of attributes. The rules fill them in first. If 
 |---|---|
 | Label | what the email is about |
 | Urgency | when Ruben has to deal with it |
-| Flags | `privacy`, `geld` (money) and `termijn` (deadline) |
-| `blijft-lokaal` (stays local) | it may not go to the cloud model |
+| Flags | `privacy`, `money` and `deadline` |
+| Stays local | it may not go to the cloud model |
 | Cancelled in time | the lesson was cancelled at least 48 hours ahead |
 | Answerable | the knowledge base has the answer, or part of it |
 
 ### Step 2: Draft
 
-This step decides using only the attributes from step 1. It adds one itself: `mens-nodig` (human needed), which means Ruben writes the reply.
+This step decides using only the attributes from step 1. It adds one itself: "human needed", which means Ruben writes the reply.
 
 ```
                   FINAL ATTRIBUTES
@@ -119,16 +119,16 @@ This step decides using only the attributes from step 1. It adds one itself: `me
 
 | Label | Almost always right | Fits more than one label |
 |---|---|---|
-| `nieuwe-aanmelding` (sign-up) | "ik wil beginnen met rijles" | "proefles", "pakket", "prijs" |
-| `lesvraag` (lesson question) | "vraag over mijn volgende les" | "les", "instructeur" |
-| `afzegging` (cancellation) | "afzeggen" or "verzetten" with a lesson date | "annuleren", "ziek" |
-| `examen` (exam) | a sender from the CBR, "praktijkexamen" | "examen", "geslaagd" |
-| `factuur` (invoice) | "factuurnummer", "aanmaning" | "betalen", "kosten" |
-| `klacht` (complaint) | "klacht", "ik ben ontevreden" | "jammer", "alweer" |
-| `geen-antwoord` (no reply) | "automatisch antwoord" in the subject | "uitschrijven", `noreply@` sender |
-| `onduidelijk` (unclear) | "sollicitatie", empty email | everything we cannot place |
+| `new-sign-up` | "I want to take lessons", "learn to drive" | "trial lesson", "package", "price" |
+| `lesson-question` | "question about my next lesson" | "lesson", "instructor" |
+| `cancellation` | "cancel" or "reschedule" with a lesson date | "another time", "sick" |
+| `exam` | a sender from the CBR, "practical exam" | "exam", "passed" |
+| `invoice` | "invoice", "payment reminder" | "pay", "costs" |
+| `complaint` | "complaint", "I'm not happy" | "disappointed", "once again" |
+| `no-reply` | "automatic reply" | "unsubscribe", `noreply@` sender |
+| `unclear` | "job application", empty email | everything we cannot place |
 
-A signal from the last column never decides alone. Two different ones for the same label do. Otherwise the rules answer `onduidelijk`, and the cloud model may choose a better label.
+A signal from the last column never decides alone. Two different ones for the same label do. Otherwise the rules answer `unclear`, and the cloud model may choose a better label.
 
 If an email has two subjects, a complaint wins, otherwise the most urgent one. The line mentions the other subject.
 
@@ -138,17 +138,17 @@ Code always calculates the urgency, never the model. "Now" is Monday 19 October 
 
 | Date of the lesson, exam or payment | Urgency |
 |---|---|
-| Before Thu 22 Oct, 08:00: too late if he waits until tomorrow | `vandaag` (today) |
-| Before Wed 28 Oct, 08:00: too late if he waits until next Monday | `deze-week` (this week) |
-| Later | `kan-wachten` (can wait) |
-| No date | `deze-week` |
+| Before Thu 22 Oct, 08:00: too late if he waits until tomorrow | `today` |
+| Before Wed 28 Oct, 08:00: too late if he waits until next Monday | `this-week` |
+| Later | `can-wait` |
+| No date | `this-week` |
 
 Some emails have their own rule:
 
-- **Complaints, a death, suspicious payment requests, cancellations without a date:** always `vandaag`.
-- **Sign-ups:** `vandaag` if they would otherwise wait three days or more, because by then they have chosen another school.
-- **Lessons that are already over:** `deze-week`. Only the payment is left to settle.
-- **No reply needed:** `kan-wachten`.
+- **Complaints, a death, suspicious payment requests, cancellations without a date:** always `today`.
+- **Sign-ups:** `today` if they would otherwise wait three days or more, because by then they have chosen another school.
+- **Lessons that are already over:** `this-week`. Only the payment is left to settle.
+- **No reply needed:** `can-wait`.
 
 **Does the student have to pay?** We count from the moment the email **arrived**, not from when Ruben reads it. Otherwise students pay for his full inbox. An email from Saturday 10:00 that cancels a lesson on Monday 14:00 is 52 hours ahead, so it is free.
 
@@ -165,7 +165,7 @@ Some emails have their own rule:
 | Good news, such as a passed exam | Ruben wants to congratulate students himself |
 | Spam and automatic emails | No reply needed. This is the only kind Ruben can skip |
 
-All other emails get a draft. Every fact in it names its source: the knowledge base, the email or an answer from Ruben. A missing fact stays visible, for example `[OPEN: nieuwe tijd, Ruben bevestigt]` (new time, Ruben confirms).
+All other emails get a draft. Every fact in it names its source: the knowledge base, the email or an answer from Ruben. A missing fact stays visible, for example `[OPEN: new time, Ruben confirms]`.
 
 ## 4. What does not go to the cloud model
 
@@ -181,7 +181,7 @@ We choose per kind, not per email. To judge an email separately, the model would
 |---|---|
 | The model does not answer | Try three times, then keep the rules' result, without a draft |
 | The model gives an unknown label or is in doubt | Keep the rules' result |
-| A draft contains a fact without a source | Throw it away, `mens-nodig` |
+| A draft contains a fact without a source | Throw it away, Ruben writes the reply |
 | The flow stops halfway | Every line is saved at once, so a restart continues where it stopped |
 | The flow runs twice | Lines are replaced, not added: 44, never 88 |
 

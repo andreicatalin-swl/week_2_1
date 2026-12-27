@@ -79,6 +79,6 @@ docker compose stop
 
 ## Good to know
 
-- **Error `de gateway gaf geen antwoord` (the gateway gave no answer):** the gateway in window 1 is not running.
+- **Error `the gateway gave no answer`:** the gateway in window 1 is not running.
 - **Back to the made-up emails:** run `Remove-Item Env:INBOX_FILE`, then continue from step 3.
 - **Another inbox overwrites the result.** Copy `output/output.json` first if you want to keep it.
